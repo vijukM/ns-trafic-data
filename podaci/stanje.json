@@ -1,20 +1,20 @@
 {
- "napravljeno_utc": "2026-12-09T02:10:30Z",
+ "napravljeno_utc": "2026-12-09T02:15:34Z",
  "poslednje": {
-  "vreme_utc": "2026-12-09T02:10:30Z",
+  "vreme_utc": "2026-12-09T02:15:34Z",
   "okidac": "cron-job.org",
   "izvor": "glavni",
-  "feed_updated_utc": "2026-12-09T02:05:39Z",
+  "feed_updated_utc": "2026-12-09T02:10:49Z",
   "traka": "172",
-  "novih_intervala": "145"
+  "novih_intervala": "124"
  },
  "poslednja_greska": null,
  "sati": [
   {
    "sat": "2026-12-07T03",
-   "citanja": 10,
+   "citanja": 8,
    "greske": 0,
-   "novih": 1372
+   "novih": 1104
   },
   {
    "sat": "2026-12-07T04",
@@ -300,9 +300,9 @@
   },
   {
    "sat": "2026-12-09T03",
-   "citanja": 3,
+   "citanja": 4,
    "greske": 0,
-   "novih": 295
+   "novih": 419
   }
  ],
  "propusteno_7d": [
