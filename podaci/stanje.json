@@ -1,20 +1,20 @@
 {
- "napravljeno_utc": "2026-12-18T02:55:31Z",
+ "napravljeno_utc": "2026-12-18T03:00:59Z",
  "poslednje": {
-  "vreme_utc": "2026-12-18T02:55:31Z",
+  "vreme_utc": "2026-12-18T03:00:59Z",
   "okidac": "cron-job.org",
-  "izvor": "rezerva",
-  "feed_updated_utc": "2026-12-18T02:20:48Z",
+  "izvor": "glavni",
+  "feed_updated_utc": "2026-12-18T03:00:39Z",
   "traka": "172",
-  "novih_intervala": "145"
+  "novih_intervala": "169"
  },
  "poslednja_greska": "2026-12-18T02:50:33Z",
  "sati": [
   {
    "sat": "2026-12-16T04",
-   "citanja": 12,
+   "citanja": 11,
    "greske": 0,
-   "novih": 1527
+   "novih": 1379
   },
   {
    "sat": "2026-12-16T05",
@@ -297,6 +297,12 @@
    "citanja": 7,
    "greske": 6,
    "novih": 609
+  },
+  {
+   "sat": "2026-12-18T04",
+   "citanja": 1,
+   "greske": 0,
+   "novih": 169
   }
  ],
  "propusteno_7d": [
@@ -334,10 +340,18 @@
   },
   {
    "od_utc": "2026-12-18T02:30:00Z",
-   "do_utc": "2026-12-18T02:50:00Z",
+   "do_utc": "2026-12-18T02:40:00Z",
    "od_lokalno": "2026-12-18 03:30",
+   "do_lokalno": "2026-12-18 03:40",
+   "intervala": 3,
+   "uzrok": "izvor_greska"
+  },
+  {
+   "od_utc": "2026-12-18T02:50:00Z",
+   "do_utc": "2026-12-18T02:50:00Z",
+   "od_lokalno": "2026-12-18 03:50",
    "do_lokalno": "2026-12-18 03:50",
-   "intervala": 5,
+   "intervala": 1,
    "uzrok": "izvor_greska"
   }
  ]
