@@ -1,12 +1,12 @@
 {
- "napravljeno_utc": "2027-01-01T04:01:21Z",
+ "napravljeno_utc": "2027-01-01T04:05:29Z",
  "poslednje": {
-  "vreme_utc": "2027-01-01T04:01:21Z",
+  "vreme_utc": "2027-01-01T04:05:29Z",
   "okidac": "cron-job.org",
   "izvor": "glavni",
   "feed_updated_utc": "2027-01-01T04:00:51Z",
   "traka": "172",
-  "novih_intervala": "169"
+  "novih_intervala": "0"
  },
  "poslednja_greska": null,
  "sati": [
@@ -300,7 +300,7 @@
   },
   {
    "sat": "2027-01-01T05",
-   "citanja": 1,
+   "citanja": 2,
    "greske": 0,
    "novih": 169
   }
